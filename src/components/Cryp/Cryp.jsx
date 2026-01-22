@@ -290,7 +290,6 @@ const onSubmit = async (event) => {
         </div>
       )}
 
-      {/* ❌ Error Popup */}
       {errorPopup && (
         <div className="fixed inset-0 bg-slate-900/70 backdrop-blur flex justify-center items-center z-50">
           <div className="bg-white border border-red-500 p-6 rounded-xl shadow-lg text-center w-[320px]">
